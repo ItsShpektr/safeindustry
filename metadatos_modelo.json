@@ -1,0 +1,63 @@
+{
+  "nombre": "SafeIndustry - falla a 7 dias",
+  "objetivo": "falla_7_dias",
+  "features": [
+    "temperatura_c",
+    "vibracion_mm_s",
+    "horas_operacion",
+    "dias_desde_mantencion",
+    "presion_bar"
+  ],
+  "dtypes": {
+    "temperatura_c": "float64",
+    "vibracion_mm_s": "float64",
+    "horas_operacion": "int64",
+    "dias_desde_mantencion": "int64",
+    "presion_bar": "float64"
+  },
+  "rangos": {
+    "temperatura_c": [
+      32.4,
+      112.6
+    ],
+    "vibracion_mm_s": [
+      0.2,
+      7.55
+    ],
+    "horas_operacion": [
+      108.0,
+      8965.0
+    ],
+    "dias_desde_mantencion": [
+      0.0,
+      180.0
+    ],
+    "presion_bar": [
+      1.79,
+      10.79
+    ]
+  },
+  "medias": {
+    "temperatura_c": 71.33614583333333,
+    "vibracion_mm_s": 3.187479166666667,
+    "horas_operacion": 4688.465625,
+    "dias_desde_mantencion": 87.63229166666666,
+    "presion_bar": 6.4193541666666665
+  },
+  "umbral": 0.5,
+  "compensa_desbalance": false,
+  "metricas_test": {
+    "accuracy": 0.875,
+    "precision": 0.7,
+    "recall": 0.3684210526315789,
+    "f1": 0.4827586206896552,
+    "roc_auc": 0.8088848358520062
+  },
+  "fecha_entrenamiento": "2026-11-28 23:45",
+  "versiones": {
+    "python": "3.13.18",
+    "xgboost": "3.4.1",
+    "scikit-learn": "1.6.1",
+    "pandas": "2.2.3"
+  }
+}
